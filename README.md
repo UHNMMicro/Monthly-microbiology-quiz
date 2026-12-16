@@ -4,6 +4,20 @@ A monthly educational quiz series for healthcare professionals covering microbio
 
 ## Current Quiz
 
+❄️ **December 2026 – Winter Microbiology Challenge**
+
+🎄 **Special Edition: Interactive Winter Microbiology Quiz**
+
+Test your knowledge of winter infections, infection prevention and vaccination in five interactive rounds.
+
+Each correct answer illuminates part of a festive winter hospital scene. Participants receive explanations after each round and can provide feedback before accessing a participation certificate.
+
+**Quiz Link**
+
+https://UHNMMicro.github.io/Monthly-microbiology-quiz/winter-december-2026.html
+
+## Previous Quizzes
+
 💊 November 2026 – World AMR Awareness Week: Every Antibiotic Decision Matters
 
 🕹️ Special Edition: Interactive AMR Arcade Challenge
@@ -15,9 +29,6 @@ Quiz Link
 https://UHNMMicro.github.io/Monthly-microbiology-quiz/WAAW-november-2026.html
 
 ---
-
-## Previous Quizzes
-
 🎃 October 2026 – Influenza: Stay Strong. Get Vaccinated.
 
 **Quiz Link**
