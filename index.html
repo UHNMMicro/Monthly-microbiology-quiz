@@ -1,16 +1,17 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
 <title>UHNM Monthly Microbiology Quiz</title>
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <script data-goatcounter="https://husambilginer.goatcounter.com/count"
         data-goatcounter-title="Microbiology Quiz Hub"
-        async src="//gc.zgo.at/count.js"></script>
-    
+        async src="https://gc.zgo.at/count.js"></script>
+
 <style>
-    
 body{
     font-family: Arial, sans-serif;
     background:#F4F8FB;
@@ -49,9 +50,11 @@ h1{
     border-radius:8px;
     font-size:18px;
     font-weight:bold;
+    line-height:1.5;
 }
 
-.quiz-link:hover{
+.quiz-link:hover,
+.quiz-link:focus-visible{
     background:#003087;
 }
 
@@ -60,20 +63,33 @@ h1{
     margin-top:30px;
 }
 
+.quiz-description{
+    color:#425563;
+    max-width:650px;
+    margin:15px auto 25px;
+    line-height:1.7;
+}
+
 .footer{
     margin-top:30px;
     font-size:14px;
     color:#666;
+    line-height:1.6;
 }
 
+@media(max-width:600px){
+    body{padding:12px;}
+    .container{padding:20px 15px;}
+    .quiz-link{font-size:16px;}
+}
 </style>
 </head>
 
 <body>
 
-<div class="container">
+<main class="container">
 
-<h1>🦠 Monthly Microbiology Quiz 🦠 </h1>
+<h1>🦠 Monthly Microbiology Quiz 🦠</h1>
 
 <p class="subtitle">
 Monthly educational quizzes covering microbiology, infectious diseases,
@@ -82,19 +98,29 @@ vaccination, antimicrobial stewardship and infection prevention.
 
 <h2 class="section-title">Current Quiz</h2>
 
+<a class="quiz-link" href="winter-december-2026.html">
+❄️ December 2026<br>
+Winter Microbiology Challenge<br>
+🎄 Interactive Winter Quiz
+</a>
+
+<p class="quiz-description">
+❄️ December 2026 Special Edition<br>
+Test your knowledge of winter infections, infection prevention and
+vaccination in five interactive rounds.<br><br>
+✨ Each correct answer lights up part of a festive winter
+hospital scene.<br>
+🔔 Complete the challenge to enjoy a festive finale.<br>
+🏆 Share your feedback and access your participation certificate.
+</p>
+
+<h2 class="section-title">Previous Quizzes</h2>
+
 <a class="quiz-link" href="WAAW-november-2026.html">
 💊 November 2026<br>
 World AMR Awareness Week<br>
 AMR Arcade Challenge
 </a>
-
-<p style="color:#425563;max-width:650px;margin:15px auto;text-align:center;">
-💊 World AMR Awareness Week 2026 Special Edition<br>
-🕹️ Test your antimicrobial stewardship knowledge and defeat resistant bacteria.<br><br>
-🏆 Complete the challenge to claim your certificate of completion.
-</p>
-
-<h2 class="section-title">Previous Quizzes</h2>
 
 <a class="quiz-link" href="influenza-october-2026.html">
 🎃 October 2026<br>
@@ -108,11 +134,9 @@ Lyme Disease
 
 <hr>
 
-<div class="footer">
+<footer class="footer">
 
-<p>
-Developed by
-</p>
+<p>Developed by</p>
 
 <p>
 Dr Huseyin Bilgin<br>
@@ -126,12 +150,12 @@ University Hospitals of North Midlands NHS Trust
 
 <p>
 Educational resource only.<br>
-No patient-identifiable or confidential information is collected or stored.
+No patient-identifiable or confidential clinical information is requested.
 </p>
 
-</div>
+</footer>
 
-</div>
+</main>
 
 </body>
 </html>
